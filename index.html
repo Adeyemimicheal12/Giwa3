@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>LuxePaint — Premium Painting Consulting</title>
+<meta name="description" content="Premium painting consulting for residential, commercial and luxury interiors. Color strategy, finish selection, and project oversight." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<script src="https://unpkg.com/framer-motion@11.3.19/dist/framer-motion.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar" class="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="brand">
+      <span class="brand__mark">V</span>
+      <span class="brand__name">VID<span class="accent">Paint</span></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+      <a href="https://wa.me/08100467853" target="_blank" rel="noreferrer" class="btn btn--whatsapp">WhatsApp</a>
+      <a href="tel:09130374485" class="btn btn--accent">Call Now</a>
+    </div>
+    <button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero__bg" style="background-image:url('assets/hero.jpg')"></div>
+  <div class="hero__overlay"></div>
+  <div class="container hero__content reveal">
+    <span class="eyebrow">Volume Interior Design</span>
+    <h1>Transform Your Space With <span class="accent">Master-Crafted</span> Color</h1>
+    <p>From timeless residential interiors to landmark commercial projects — strategy, color, and finish guidance from award-winning consultants.</p>
+    <div class="hero__cta">
+      <a href="#quote" class="btn btn--accent btn--lg">Get a Free Consultation</a>
+      <a href="#portfolio" class="btn btn--ghost btn--lg">View Our Work</a>
+    </div>
+    <div class="stats">
+      <div><span class="stat" data-count="500">0</span><span>+</span><p>Projects Delivered</p></div>
+      <div><span class="stat" data-count="20">0</span><span>+</span><p>Years Experience</p></div>
+      <div><span class="stat" data-count="98">0</span><span>%</span><p>Client Satisfaction</p></div>
+      <div><span class="stat" data-count="40">0</span><span>+</span><p>Expert Consultants</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container grid-2">
+    <div class="reveal">
+      <span class="eyebrow">About Us</span>
+      <h2>Two Decades of Refined Craftsmanship</h2>
+      <p>LuxePaint partners with homeowners, architects, and developers to deliver flawless painting outcomes. Our consultants blend color theory, surface science, and project management to elevate every space.</p>
+      <ul class="bullets">
+        <li>Tailored color strategy &amp; mood boards</li>
+        <li>Premium finish &amp; material specification</li>
+        <li>On-site quality assurance &amp; supervision</li>
+        <li>Sustainable, low-VOC product sourcing</li>
+      </ul>
+      <a href="#contact" class="btn btn--dark">Meet the Team</a>
+    </div>
+    <div class="reveal">
+      <img src="assets/team.jpg" alt="LuxePaint consulting team" class="rounded-img"/>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section section--alt">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>End-to-End Painting Consultancy</h2>
+      <p>Strategic guidance through every phase of your painting project.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="card__icon">🎨</div><h3>Color Consultation</h3><p>Bespoke palettes designed around your space, lighting, and brand.</p></div>
+      <div class="card reveal"><div class="card__icon">🏛️</div><h3>Interior Design Painting</h3><p>Refined interior schemes for residences, hospitality, and offices.</p></div>
+      <div class="card reveal"><div class="card__icon">🏢</div><h3>Commercial Projects</h3><p>Scalable solutions for retail, corporate, and large developments.</p></div>
+      <div class="card reveal"><div class="card__icon">🛡️</div><h3>Surface &amp; Finish Advisory</h3><p>Expert specification of finishes, primers, and protective coatings.</p></div>
+      <div class="card reveal"><div class="card__icon">🌿</div><h3>Eco &amp; Low-VOC Solutions</h3><p>Healthier, sustainable products without compromising quality.</p></div>
+      <div class="card reveal"><div class="card__icon">📐</div><h3>Project Supervision</h3><p>On-site oversight ensuring flawless execution start to finish.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Selected Projects</h2>
+      <p>A glimpse into spaces we've transformed.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip is-active" data-filter="all">All</button>
+      <button class="chip" data-filter="interior">Interior</button>
+      <button class="chip" data-filter="exterior">Exterior</button>
+      <button class="chip" data-filter="commercial">Commercial</button>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="gallery__item reveal" data-cat="interior"><img src="assets/project-1.jpg" alt="Interior project"/><figcaption>Modern Penthouse</figcaption></figure>
+      <figure class="gallery__item reveal" data-cat="exterior"><img src="assets/project-2.jpg" alt="Exterior project"/><figcaption>Coastal Villa</figcaption></figure>
+      <figure class="gallery__item reveal" data-cat="commercial"><img src="assets/project-3.jpg" alt="Commercial project"/><figcaption>Boutique Hotel</figcaption></figure>
+      <figure class="gallery__item reveal" data-cat="interior"><img src="assets/project-4.jpg" alt="Interior project"/><figcaption>Heritage Townhouse</figcaption></figure>
+      <figure class="gallery__item reveal" data-cat="commercial"><img src="assets/project-5.jpg" alt="Commercial project"/><figcaption>Corporate HQ</figcaption></figure>
+      <figure class="gallery__item reveal" data-cat="exterior"><img src="assets/project-6.jpg" alt="Exterior project"/><figcaption>Garden Estate</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section section--alt">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="cards">
+      <blockquote class="quote reveal"><p>"LuxePaint reimagined our home with a palette we'd never have dreamed of. The result is breathtaking."</p><footer>— Amelia R., Homeowner</footer></blockquote>
+      <blockquote class="quote reveal"><p>"Professional, precise, and a delight to work with. They made our hotel reopening a triumph."</p><footer>— Marcus L., Hospitality Group</footer></blockquote>
+      <blockquote class="quote reveal"><p>"Their color strategy elevated our brand environments across 40 retail locations."</p><footer>— Priya N., Retail Director</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Insights</span>
+      <h2>From the Journal</h2>
+    </div>
+    <div class="cards">
+      <article class="post reveal"><img src="assets/project-1.jpg" alt=""/><div><h3>Choosing Timeless Neutrals</h3><p>How to build a palette that ages gracefully across decades.</p></div></article>
+      <article class="post reveal"><img src="assets/project-3.jpg" alt=""/><div><h3>Finishes Decoded</h3><p>Matte, eggshell, satin: what each finish does for a room.</p></div></article>
+      <article class="post reveal"><img src="assets/project-5.jpg" alt=""/><div><h3>Brand-Led Color in Retail</h3><p>Why color systems are the unsung hero of brand environments.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE / CONTACT FORM -->
+<section id="quote" class="section section--alt">
+  <div class="container grid-2">
+    <div class="reveal">
+      <span class="eyebrow">Free Consultation</span>
+      <h2>Tell Us About Your Project</h2>
+      <p>Share a few details and one of our consultants will reach out within 24 hours.</p>
+      <ul class="contact-list">
+        <li>📞 <a href="tel:+15555555555">+1 (555) 555-5555</a></li>
+        <li>✉️ <a href="mailto:hello@luxepaint.co">hello@luxepaint.co</a></li>
+        <li>📍 221 Madison Ave, New York</li>
+      </ul>
+    </div>
+    <form id="quoteForm" class="form reveal" novalidate>
+      <div class="row">
+        <input required type="text" name="name" placeholder="Full name" />
+        <input required type="email" name="email" placeholder="Email" />
+      </div>
+      <div class="row">
+        <input type="tel" name="phone" placeholder="Phone" />
+        <select name="service">
+          <option>Color Consultation</option>
+          <option>Interior Painting</option>
+          <option>Exterior Painting</option>
+          <option>Commercial Project</option>
+        </select>
+      </div>
+      <select name="budget">
+        <option>Budget range</option>
+        <option>Under $5k</option><option>$5k – $15k</option><option>$15k – $50k</option><option>$50k+</option>
+      </select>
+      <textarea name="message" rows="4" placeholder="Project details"></textarea>
+      <button class="btn btn--accent btn--lg" type="submit">Request Consultation</button>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+  <div class="container narrow">
+    <div class="section__head reveal"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2></div>
+    <details class="faq reveal"><summary>How does the consultation process work?</summary><p>We start with a discovery call, visit your space, then deliver a tailored color and finish proposal.</p></details>
+    <details class="faq reveal"><summary>Do you provide painting crews?</summary><p>We collaborate with vetted partners and supervise execution end-to-end.</p></details>
+    <details class="faq reveal"><summary>What are your typical timelines?</summary><p>Most residential projects begin within 2–3 weeks of approval.</p></details>
+    <details class="faq reveal"><summary>Do you work outside the city?</summary><p>Yes — we serve clients nationwide and select international projects.</p></details>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="brand"><span class="brand__mark">L</span><span class="brand__name">Luxe<span class="accent">Paint</span></span></div>
+      <p class="muted">Premium painting consulting for spaces that inspire.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+        <a href="#" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul><li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul><li>Color Consultation</li><li>Interior Painting</li><li>Commercial Projects</li><li>Surface Advisory</li></ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p class="muted">Monthly insights on color and design.</p>
+      <form id="newsletter" class="newsletter">
+        <input type="email" placeholder="Your email" required>
+        <button class="btn btn--accent">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year"></span> LuxePaint. All rights reserved.</span>
+    <a href="#">Privacy Policy</a>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<a href="https://wa.me/15555555555" target="_blank" rel="noreferrer" class="fab fab--whatsapp" aria-label="WhatsApp">💬</a>
+<button id="toTop" class="fab fab--top" aria-label="Back to top">↑</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>
